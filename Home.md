@@ -1,4 +1,4 @@
-### Bayesian modeling specifications for "Streaming Music in the Brain: integrating attentive switching and timbre manipulation in an auditory stream segregation paradigm with polyphonic music" by Niels R. Disbergen, Giancarlo Valente, Merle-Marie Ahrens, Elia Formisano, and Robert Zatorre ###
+### Bayesian modeling specifications for "Streaming Music in the Brain: modulating top-down and bottom-up contributions to auditory stream segregation and integration with polyphonic music" by Niels R. Disbergen, Giancarlo Valente, Merle-Marie Ahrens, Elia Formisano, and Robert Zatorre ###
 
 Bayesian Hierarchical models were estimated using [Just Another Gibbs Sampler](http://mcmc-jags.sourceforge.net/ "http://mcmc-jags.sourceforge.net/") (JAGS) 3.3.0, a Bayesian hierarchical model implementation with Markov chain Monte Carlo (MCMC) inference, using the [MATJAGS](http://psiexp.ss.uci.edu/research/programs_data/jags/ "http://psiexp.ss.uci.edu/research/programs_data/jags/") 1.3.1 interface in MATLAB 2015a.
 
