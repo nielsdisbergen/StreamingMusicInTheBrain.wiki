@@ -46,8 +46,8 @@ S.a0         = mean(dPrimeEdgeCorrected);
 S.aS         = grpstats(dPrimeEdgeCorrected,subjectFactor,'mean')-S.a0;
 S.aSSDunabs  = std(S.aS);
 S.aAttention = grpstats(dPrimeEdgeCorrected,attentionFactor,'mean')-S.a0;
-S.sigma_d     = grpstats(dPrimeEdgeCorrected,subjectFactor,'std')/2;
-S.a1SDunabs   = std(S.aAttention);
+S.sigma_d    = grpstats(dPrimeEdgeCorrected,subjectFactor,'std')/2;
+S.a1SDunabs  = std(S.aAttention);
 
 mcmc_params.init0 = S;
 
